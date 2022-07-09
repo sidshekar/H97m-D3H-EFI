@@ -102,7 +102,7 @@
 			<dict>
 				<key>port-count</key>
 				<data>
-				EQAAAA==
+				FQAAAA==
 				</data>
 				<key>ports</key>
 				<dict>
@@ -112,7 +112,7 @@
 						<integer>3</integer>
 						<key>port</key>
 						<data>
-						AQAAAA==
+						AwAAAA==
 						</data>
 					</dict>
 					<key>HS02</key>
@@ -121,7 +121,7 @@
 						<integer>3</integer>
 						<key>port</key>
 						<data>
-						AgAAAA==
+						BAAAAA==
 						</data>
 					</dict>
 					<key>HS03</key>
@@ -130,13 +130,13 @@
 						<integer>0</integer>
 						<key>port</key>
 						<data>
-						BQAAAA==
+						BwAAAA==
 						</data>
 					</dict>
 					<key>HS04</key>
 					<dict>
 						<key>UsbConnector</key>
-						<integer>255</integer>
+						<integer>0</integer>
 						<key>port</key>
 						<data>
 						CAAAAA==
@@ -145,13 +145,22 @@
 					<key>HS05</key>
 					<dict>
 						<key>UsbConnector</key>
+						<integer>3</integer>
+						<key>port</key>
+						<data>
+						CgAAAA==
+						</data>
+					</dict>
+					<key>HS06</key>
+					<dict>
+						<key>UsbConnector</key>
 						<integer>0</integer>
 						<key>port</key>
 						<data>
 						CwAAAA==
 						</data>
 					</dict>
-					<key>HS06</key>
+					<key>HS07</key>
 					<dict>
 						<key>UsbConnector</key>
 						<integer>0</integer>
@@ -166,7 +175,7 @@
 						<integer>3</integer>
 						<key>port</key>
 						<data>
-						EAAAAA==
+						EgAAAA==
 						</data>
 					</dict>
 					<key>SS02</key>
@@ -175,7 +184,16 @@
 						<integer>3</integer>
 						<key>port</key>
 						<data>
-						EQAAAA==
+						EwAAAA==
+						</data>
+					</dict>
+					<key>SS03</key>
+					<dict>
+						<key>UsbConnector</key>
+						<integer>3</integer>
+						<key>port</key>
+						<data>
+						FQAAAA==
 						</data>
 					</dict>
 				</dict>
